@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>kael.adz — Creative Portfolio</title>
+
+  <meta
+    name="description"
+    content="kael.adz — Creative student, designer, frontend developer and digital creator."
+  >
+
+  <meta name="theme-color" content="#020A11">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =========================================
+       LOADER
+  ========================================== -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__mark">
+        H
+        <span></span>
+      </div>
+
+      <p>INITIALIZING PLAYER</p>
+
+      <div class="loader__track">
+        <span></span>
+      </div>
+
+      <div class="loader__meta">
+        <span>PLAYER_001</span>
+        <span>2026</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       GLOBAL BACKGROUND
+  ========================================== -->
+  <div class="site-background" aria-hidden="true">
+    <div class="site-background__grid"></div>
+    <div class="site-background__grain"></div>
+    <div class="site-background__orb site-background__orb--one"></div>
+    <div class="site-background__orb site-background__orb--two"></div>
+  </div>
+
+  <!-- =========================================
+       CUSTOM CURSOR
+  ========================================== -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- =========================================
+       SOCIAL RAIL
+  ========================================== -->
+  <aside class="social-rail" aria-label="Social media links">
+    <span class="social-rail__label">SOCIAL LINK</span>
+    <span class="social-rail__line"></span>
+
+    <a
+      href="https://www.instagram.com/kael.adz/?hl=en"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Instagram @kael.adz"
+    >
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a
+      href="https://www.tiktok.com/@eyyookal?is_from_webapp=1&sender_device=pc"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="TikTok @eyyookal"
+    >
+      <i class="fa-brands fa-tiktok"></i>
+    </a>
+
+    <a
+      href="https://wa.me/6281230482673"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </aside>
+
+  <!-- =========================================
+       NAVBAR
+  ========================================== -->
+  <header class="navbar" id="navbar">
+
+    <a href="#home" class="brand" aria-label="kael.adz Home">
+      <div class="brand__mark">
+        H
+        <span></span>
+      </div>
+
+      <div class="brand__copy">
+        <strong>kael.adz</strong>
+        <span>PLAYER // 001</span>
+      </div>
+    </a>
+
+    <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">Profile</a>
+      <a href="#skills" class="nav-link">Ability</a>
+      <a href="#projects" class="nav-link">Quest</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="navbar__actions">
+      <div class="navbar__status">
+        <span></span>
+        ONLINE
+      </div>
+
+      <a
+        href="https://wa.me/6281230482673"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-cta magnetic"
+      >
+        LET'S TALK
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+  </header>
+
+  <main>
+
+    <!-- =========================================
+         HERO
+    ========================================== -->
+    <section class="hero" id="home">
+
+      <!-- VIDEO BACKGROUND -->
+      <div class="hero-video" aria-hidden="true">
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="assets/character-main.png"
+        >
+          <source src="assets/anime-loop.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-video__overlay"></div>
+      </div>
+
+      <div class="hero__grid-lines" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- HERO COPY -->
+      <div class="hero-copy reveal">
+
+        <div class="system-badge">
+          <span class="system-badge__dot"></span>
+          PORTFOLIO ONLINE / 2026
+        </div>
+
+        <p class="hero-copy__eyebrow">
+          CREATIVE PLAYER HAS ENTERED THE WORLD
+        </p>
+
+        <h1 class="hero-title">
+          <span class="hero-title__solid">DIGITAL</span>
+          <span class="hero-title__outline">CREATOR</span>
+        </h1>
+
+        <p class="hero-copy__description">
+          I'm a vocational high school student exploring graphic design,
+          frontend development, digital creativity and visual storytelling.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="button button--primary magnetic">
+            EXPLORE MY QUEST
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a
+            href="https://www.instagram.com/kael.adz/?hl=en"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="button button--outline magnetic"
+          >
+            @kael.adz
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+
+        <div class="hero-specs">
+          <div class="hero-specs__item">
+            <span>CLASS</span>
+            <strong>CREATIVE STUDENT</strong>
+          </div>
+
+          <div class="hero-specs__item">
+            <span>ROLE</span>
+            <strong>VISUAL CREATOR</strong>
+          </div>
+
+          <div class="hero-specs__item">
+            <span>LEVEL</span>
+            <strong>LV. 12</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- HERO CHARACTER -->
+      <div class="hero-character reveal" id="heroCharacter">
+
+        <div class="character-word" aria-hidden="true">
+          PLAYER
+        </div>
+
+        <div class="character-aura" aria-hidden="true"></div>
+
+        <div class="character-hud" aria-hidden="true">
+          <div class="hud-orbit hud-orbit--one"></div>
+          <div class="hud-orbit hud-orbit--two"></div>
+          <div class="hud-orbit hud-orbit--three"></div>
+
+          <span class="hud-node hud-node--one"></span>
+          <span class="hud-node hud-node--two"></span>
+          <span class="hud-node hud-node--three"></span>
+
+          <span class="hud-cross hud-cross--one"></span>
+          <span class="hud-cross hud-cross--two"></span>
+        </div>
+
+        <div class="character-visual">
+  <img
+    src="./assets/character-main.png"
+    alt="Kael.adz Anime Character"
+    id="mainCharacter"
+    onerror="this.style.display='none'; document.querySelector('.character-error').style.display='flex';"
+  >
+
+  <div class="character-error">
+    <span>CHARACTER ASSET NOT FOUND</span>
+    <strong>assets/character-main.png</strong>
+  </div>
+</div>
+
+        <div class="character-data character-data--top">
+          <span>CHARACTER ID</span>
+          <strong>// 001</strong>
+        </div>
+
+        <div class="character-data character-data--left">
+          <span>CURRENT CLASS</span>
+          <strong>CREATIVE STUDENT</strong>
+          <small>LV. 12</small>
+        </div>
+
+        <div class="character-data character-data--right">
+          <span class="online-label">
+            <i></i>
+            ONLINE
+          </span>
+
+          <strong>kael.adz</strong>
+          <small>VISUAL CREATOR</small>
+        </div>
+
+        <div class="character-nameplate">
+          <div>
+            <span>SELECTED CHARACTER</span>
+            <h2>kael.adz</h2>
+            <p>Designer × Developer × Creator</p>
+          </div>
+
+          <div class="character-nameplate__rating">
+            ★★★★★
+          </div>
+        </div>
+
+        <span class="technical-line technical-line--left"></span>
+        <span class="technical-line technical-line--right"></span>
+      </div>
+
+      <div class="hero-scroll">
+        <span>SCROLL TO CONTINUE</span>
+
+        <div class="hero-scroll__track">
+          <i></i>
+        </div>
+      </div>
+
+      <div class="hero-corner hero-corner--left" aria-hidden="true">
+        SYS.2026
+      </div>
+
+      <div class="hero-corner hero-corner--right" aria-hidden="true">
+        LATENCY 012MS
+      </div>
+
+    </section>
+
+    <!-- =========================================
+         MARQUEE
+    ========================================== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+
+        <span>UNLOCKED NEW CHARACTER</span>
+        <span><i></i> GRAPHIC DESIGN</span>
+        <span>FRONTEND DEVELOPMENT</span>
+        <span><i></i> VISUAL STORYTELLING</span>
+        <span>CREATIVE TECHNOLOGY</span>
+
+        <span>UNLOCKED NEW CHARACTER</span>
+        <span><i></i> GRAPHIC DESIGN</span>
+        <span>FRONTEND DEVELOPMENT</span>
+        <span><i></i> VISUAL STORYTELLING</span>
+        <span>CREATIVE TECHNOLOGY</span>
+
+      </div>
+    </div>
+
+    <!-- =========================================
+         ABOUT
+    ========================================== -->
+    <section class="about section-shell" id="about">
+
+      <div class="section-heading reveal">
+        <div class="section-heading__index">01</div>
+
+        <div>
+          <p class="section-kicker">PLAYER INFORMATION</p>
+
+          <h2 class="section-title">
+            CHARACTER
+            <span>PROFILE</span>
+          </h2>
+        </div>
+
+        <div class="section-heading__meta">
+          <span>PROFILE_DATABASE</span>
+          <strong>01 / 05</strong>
+        </div>
+      </div>
+
+      <div class="about-layout">
+
+        <!-- LEFT -->
+        <div class="about-copy reveal">
+          <span class="micro-label">PROFILE // 001</span>
+
+          <h3>
+            Hi, I'm a student who loves creating
+            <span>digital experiences.</span>
+          </h3>
+
+          <p>
+            I am an SMK student interested in design, technology,
+            visual communication and digital creativity.
+          </p>
+
+          <p>
+            My goal is to continuously explore new tools, improve my
+            creative skills and transform ideas into meaningful visual
+            experiences.
+          </p>
+
+          <div class="profile-list">
+            <div>
+              <span>LOCATION</span>
+              <strong>Malang, Jawa Timur, Indonesia</strong>
+            </div>
+
+            <div>
+              <span>COMPANY</span>
+              <strong>Nortis AI Academy</strong>
+            </div>
+
+            <div>
+              <span>DIVISION</span>
+              <strong>AI Designer</strong>
+            </div>
+          </div>
+
+          <a
+            href="https://wa.me/6281230482673"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-link magnetic"
+          >
+            START CONVERSATION
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+
+        <!-- CENTER -->
+        <div class="profile-character reveal">
+
+          <div class="profile-card">
+
+            <div class="profile-card__top">
+              <span>CHARACTER SELECT</span>
+              <span>★★★★★</span>
+            </div>
+
+            <div class="profile-card__image">
+              <div class="profile-card__halo"></div>
+
+              <img
+                src="assets/character-profile.png"
+                data-fallback="assets/character-main.png"
+                alt="kael.adz character profile"
+              >
+
+              <span class="profile-card__line profile-card__line--x"></span>
+              <span class="profile-card__line profile-card__line--y"></span>
+            </div>
+
+            <div class="profile-card__bottom">
+              <span>CREATOR CLASS</span>
+              <h3>kael.adz</h3>
+              <p>Visual Designer / Student</p>
+            </div>
+          </div>
+
+          <span class="profile-index profile-index--one">
+            SELECT_001
+          </span>
+
+          <span class="profile-index profile-index--two">
+            RARE_05
+          </span>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="profile-abilities reveal">
+
+          <div class="profile-ability">
+            <div class="profile-ability__connector">
+              <span></span>
+              <i></i>
+            </div>
+
+            <div>
+              <span>ABILITY 01</span>
+              <h4>Creativity</h4>
+              <p>
+                Transforming ideas into visual concepts.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile-ability">
+            <div class="profile-ability__connector">
+              <span></span>
+              <i></i>
+            </div>
+
+            <div>
+              <span>ABILITY 02</span>
+              <h4>Visual Sense</h4>
+              <p>
+                Exploring composition, typography and digital visuals.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile-ability">
+            <div class="profile-ability__connector">
+              <span></span>
+              <i></i>
+            </div>
+
+            <div>
+              <span>ABILITY 03</span>
+              <h4>Technology</h4>
+              <p>
+                Combining creative design with modern digital tools.
+              </p>
+            </div>
+          </div>
+
+          <div class="profile-rating">
+            <span>PLAYER RATING</span>
+
+            <div>
+              <strong>★★★★★</strong>
+              <small>05 / 05</small>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =========================================
+         CINEMATIC VIDEO
+    ========================================== -->
+    <section class="cinematic">
+
+      <video
+        class="cinematic__video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="assets/character-main.png"
+      >
+        <source src="assets/anime-loop.mp4" type="video/mp4">
+      </video>
+
+      <div class="cinematic__overlay"></div>
+      <div class="cinematic__scanline"></div>
+
+      <div class="cinematic__hud cinematic__hud--left">
+        <span>CINEMA_SEQUENCE</span>
+        <strong>02:14:08</strong>
+      </div>
+
+      <div class="cinematic__hud cinematic__hud--right">
+        <span>VISUAL_MODE</span>
+        <strong>ACTIVE</strong>
+      </div>
+
+      <div class="cinematic__content reveal">
+
+        <span class="cinematic__label">
+          CINEMATIC MODE
+        </span>
+
+        <h2>
+          ENTER MY
+          <strong>DIGITAL WORLD</strong>
+        </h2>
+
+        <p>
+          A creative space where design, technology and visual storytelling
+          become one experience.
+        </p>
+
+        <a href="#skills" class="button button--glass magnetic">
+          ENTER WORLD
+          <i class="fa-solid fa-arrow-down"></i>
+        </a>
+
+      </div>
+
+      <div class="cinematic__bottom-line"></div>
+
+    </section>
+
+    <!-- =========================================
+         SKILLS
+    ========================================== -->
+    <section class="skills section-shell" id="skills">
+
+      <div class="section-heading reveal">
+        <div class="section-heading__index">02</div>
+
+        <div>
+          <p class="section-kicker">ABILITY SYSTEM</p>
+
+          <h2 class="section-title">
+            SKILL
+            <span>TREE</span>
+          </h2>
+        </div>
+
+        <div class="section-heading__meta">
+          <span>SKILL_DATABASE</span>
+          <strong>05 UNLOCKED</strong>
+        </div>
+      </div>
+
+      <div class="skill-grid">
+
+        <!-- MAIN -->
+        <article
+          class="skill-card skill-card--featured reveal"
+          data-progress="90"
+        >
+          <div class="skill-card__header">
+            <span>ABILITY // 001</span>
+            <span>PRIMARY</span>
+          </div>
+
+          <div class="skill-card__icon">
+            <i class="fa-solid fa-pen-ruler"></i>
+          </div>
+
+          <div class="skill-card__content">
+            <span>VISUAL CORE</span>
+
+            <h3>Graphic<br>Design</h3>
+
+            <p>
+              Visual communication, social media design,
+              poster and branding.
+            </p>
+          </div>
+
+          <div class="skill-card__footer">
+            <div>
+              <span>PROGRESS</span>
+              <strong>90%</strong>
+            </div>
+
+            <div class="skill-progress">
+              <span></span>
+            </div>
+
+            <strong class="skill-level">
+              LV. 09
+            </strong>
+          </div>
+
+          <span class="skill-card__number">01</span>
+        </article>
+
+        <!-- SKILL 2 -->
+        <article class="skill-card reveal" data-progress="82">
+
+          <div class="skill-card__header">
+            <span>ABILITY // 002</span>
+            <span>UNLOCKED</span>
+          </div>
+
+          <div class="skill-card__icon">
+            <i class="fa-solid fa-code"></i>
+          </div>
+
+          <div class="skill-card__content">
+            <span>DEVELOPMENT</span>
+
+            <h3>Frontend Development</h3>
+
+            <p>
+              HTML, CSS and JavaScript interface development.
+            </p>
+          </div>
+
+          <div class="skill-card__footer">
+            <div>
+              <span>PROGRESS</span>
+              <strong>82%</strong>
+            </div>
+
+            <div class="skill-progress">
+              <span></span>
+            </div>
+
+            <strong class="skill-level">
+              LV. 08
+            </strong>
+          </div>
+        </article>
+
+        <!-- SKILL 3 -->
+        <article class="skill-card reveal" data-progress="85">
+
+          <div class="skill-card__header">
+            <span>ABILITY // 003</span>
+            <span>UNLOCKED</span>
+          </div>
+
+          <div class="skill-card__icon">
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+
+          <div class="skill-card__content">
+            <span>INTERFACE</span>
+
+            <h3>UI Design</h3>
+
+            <p>
+              Creating modern, clean and immersive digital interfaces.
+            </p>
+          </div>
+
+          <div class="skill-card__footer">
+            <div>
+              <span>PROGRESS</span>
+              <strong>85%</strong>
+            </div>
+
+            <div class="skill-progress">
+              <span></span>
+            </div>
+
+            <strong class="skill-level">
+              LV. 08
+            </strong>
+          </div>
+        </article>
+
+        <!-- SKILL 4 -->
+        <article class="skill-card reveal" data-progress="80">
+
+          <div class="skill-card__header">
+            <span>ABILITY // 004</span>
+            <span>UNLOCKED</span>
+          </div>
+
+          <div class="skill-card__icon">
+            <i class="fa-solid fa-clapperboard"></i>
+          </div>
+
+          <div class="skill-card__content">
+            <span>MOTION</span>
+
+            <h3>Video Editing</h3>
+
+            <p>
+              Short-form video and visual storytelling.
+            </p>
+          </div>
+
+          <div class="skill-card__footer">
+            <div>
+              <span>PROGRESS</span>
+              <strong>80%</strong>
+            </div>
+
+            <div class="skill-progress">
+              <span></span>
+            </div>
+
+            <strong class="skill-level">
+              LV. 08
+            </strong>
+          </div>
+        </article>
+
+        <!-- SKILL 5 -->
+        <article class="skill-card reveal" data-progress="86">
+
+          <div class="skill-card__header">
+            <span>ABILITY // 005</span>
+            <span>UNLOCKED</span>
+          </div>
+
+          <div class="skill-card__icon">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          </div>
+
+          <div class="skill-card__content">
+            <span>AI SYSTEM</span>
+
+            <h3>Generative AI</h3>
+
+            <p>
+              AI-assisted creative workflow and ideation.
+            </p>
+          </div>
+
+          <div class="skill-card__footer">
+            <div>
+              <span>PROGRESS</span>
+              <strong>86%</strong>
+            </div>
+
+            <div class="skill-progress">
+              <span></span>
+            </div>
+
+            <strong class="skill-level">
+              LV. 08
+            </strong>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- =========================================
+         PROJECTS
+    ========================================== -->
+    <section class="projects section-shell" id="projects">
+
+      <div class="projects-header reveal">
+
+        <div>
+          <p class="section-kicker">
+            COMPLETED QUEST
+          </p>
+
+          <h2 class="section-title">
+            SELECTED
+            <span>WORKS</span>
+          </h2>
+        </div>
+
+        <div class="projects-header__info">
+          <span>
+            QUEST DATABASE
+          </span>
+
+          <p>
+            Selected experiments and projects from my
+            creative journey.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card project-card--featured reveal">
+
+          <div class="project-card__media">
+
+            <img
+              src="assets/project-01.jpg"
+              alt="Futuristic Festival Campaign"
+              loading="lazy"
+              class="project-image"
+            >
+
+            <div class="project-card__fallback">
+              <span>01</span>
+            </div>
+
+            <span class="project-card__id">
+              QUEST // 001
+            </span>
+
+            <div class="project-card__view">
+              VIEW
+            </div>
+
+            <div class="project-card__scan"></div>
+          </div>
+
+          <div class="project-card__copy">
+
+            <div class="project-card__meta">
+              <span>VISUAL DESIGN</span>
+              <span>2026</span>
+            </div>
+
+            <h3>
+              Futuristic
+              Festival Campaign
+            </h3>
+
+            <p>
+              Experimental visual campaign combining futuristic design,
+              editorial layout and cinematic art direction.
+            </p>
+
+            <div class="project-card__tags">
+              <span>ART DIRECTION</span>
+              <span>POSTER</span>
+              <span>CAMPAIGN</span>
+            </div>
+
+          </div>
+
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="project-card reveal">
+
+          <div class="project-card__media">
+
+            <img
+              src="assets/project-02.jpg"
+              alt="Creative Website Project"
+              loading="lazy"
+              class="project-image"
+            >
+
+            <div class="project-card__fallback">
+              <span>02</span>
+            </div>
+
+            <span class="project-card__id">
+              QUEST // 002
+            </span>
+
+            <div class="project-card__view">
+              VIEW
+            </div>
+
+            <div class="project-card__scan"></div>
+          </div>
+
+          <div class="project-card__copy">
+
+            <div class="project-card__meta">
+              <span>FRONTEND</span>
+              <span>2026</span>
+            </div>
+
+            <h3>
+              Creative Website
+            </h3>
+
+            <p>
+              Interactive landing page built using HTML,
+              CSS and JavaScript.
+            </p>
+
+            <div class="project-card__tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JAVASCRIPT</span>
+            </div>
+
+          </div>
+
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="project-card reveal">
+
+          <div class="project-card__media">
+
+            <img
+              src="assets/project-03.jpg"
+              alt="Digital Campaign Project"
+              loading="lazy"
+              class="project-image"
+            >
+
+            <div class="project-card__fallback">
+              <span>03</span>
+            </div>
+
+            <span class="project-card__id">
+              QUEST // 003
+            </span>
+
+            <div class="project-card__view">
+              VIEW
+            </div>
+
+            <div class="project-card__scan"></div>
+          </div>
+
+          <div class="project-card__copy">
+
+            <div class="project-card__meta">
+              <span>CONTENT</span>
+              <span>2026</span>
+            </div>
+
+            <h3>
+              Digital Campaign
+            </h3>
+
+            <p>
+              Social media content and visual storytelling experiments.
+            </p>
+
+            <div class="project-card__tags">
+              <span>CONTENT</span>
+              <span>DESIGN</span>
+              <span>SOCIAL</span>
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+      <div class="project-counter reveal">
+        <span>
+          PROJECT ARCHIVE
+        </span>
+
+        <div>
+          <strong>03</strong>
+          <small>SELECTED WORKS</small>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- =========================================
+         CONTACT
+    ========================================== -->
+    <section class="contact" id="contact">
+
+      <div class="contact__background-word" aria-hidden="true">
+        CONNECT
+      </div>
+
+      <div class="contact__grid" aria-hidden="true"></div>
+
+      <div class="contact-shell">
+
+        <div class="contact-copy reveal">
+
+          <div class="system-badge">
+            <span class="system-badge__dot"></span>
+            FINAL QUEST
+          </div>
+
+          <h2>
+            LET'S MAKE
+            <span>SOMETHING</span>
+            COOL.
+          </h2>
+
+          <p>
+            Feel free to contact me for collaborations, projects,
+            creative experiments or just to say hello.
+          </p>
+
+          <a
+            href="https://wa.me/6281230482673"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="whatsapp-cta magnetic"
+          >
+            <div>
+              <span>START CONVERSATION</span>
+              <strong>WhatsApp Me</strong>
+            </div>
+
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+
+        </div>
+
+        <div class="contact-socials reveal">
+
+          <!-- INSTAGRAM -->
+          <a
+            href="https://www.instagram.com/kael.adz/?hl=en"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-social magnetic"
+          >
+            <div class="contact-social__icon">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+
+            <div class="contact-social__copy">
+              <span>INSTAGRAM</span>
+              <strong>@kael.adz</strong>
+            </div>
+
+            <div class="contact-social__arrow">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </div>
+          </a>
+
+          <!-- TIKTOK -->
+          <a
+            href="https://www.tiktok.com/@eyyookal?is_from_webapp=1&sender_device=pc"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-social magnetic"
+          >
+            <div class="contact-social__icon">
+              <i class="fa-brands fa-tiktok"></i>
+            </div>
+
+            <div class="contact-social__copy">
+              <span>TIKTOK</span>
+              <strong>@eyyookal</strong>
+            </div>
+
+            <div class="contact-social__arrow">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </div>
+          </a>
+
+          <!-- WHATSAPP -->
+          <a
+            href="https://wa.me/6281230482673"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-social magnetic"
+          >
+            <div class="contact-social__icon">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+
+            <div class="contact-social__copy">
+              <span>WHATSAPP</span>
+              <strong>+62 812 3048 2673</strong>
+            </div>
+
+            <div class="contact-social__arrow">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </div>
+          </a>
+
+          <div class="contact-socials__status">
+            <span>
+              <i></i>
+              PLAYER AVAILABLE
+            </span>
+
+            <span>
+              RESPONSE MODE // ACTIVE
+            </span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="contact__floor-light"></div>
+
+    </section>
+
+  </main>
+
+  <!-- =========================================
+       FOOTER
+  ========================================== -->
+  <footer class="footer">
+
+    <a href="#home" class="footer__brand">
+      <strong>kael.adz</strong>
+      <span>PLAYER_001</span>
+    </a>
+
+    <p>
+      CREATIVE PORTFOLIO // 2026
+    </p>
+
+    <div class="footer__links">
+
+      <a
+        href="https://www.instagram.com/kael.adz/?hl=en"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Instagram
+      </a>
+
+      <a
+        href="https://www.tiktok.com/@eyyookal?is_from_webapp=1&sender_device=pc"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        TikTok
+      </a>
+
+      <a
+        href="https://wa.me/6281230482673"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        WhatsApp
+      </a>
+
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
